@@ -55,7 +55,7 @@ spring:
 
 ### 5. 인코딩 설정 (중요: 한글 깨짐 방지)
 - 메시지 파일(message.properties)의 한글이 깨지지 않도록 반드시 아래 설정을 완료해야 합니다.
-- Settings (Ctrl+Alt+S) > Editor > File Encodings 이동
+- Settings (Ctrl+Alt+S 또는 cmd + ,) > Editor > File Encodings 이동
 - 하단의 Properties Files (.properties) 설정 변경:
 ```
 Default encoding: UTF-8
