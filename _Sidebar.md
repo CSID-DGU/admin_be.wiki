@@ -5,7 +5,7 @@
 * [[System Architecture|시스템-아키텍처]]
 * [[Convention|코드-컨벤션]]
 * [[Security|보안]]
-* [[Error Handling|에러-핸들링]]
+* [[Error Handling|공통 에러 응답 및 ErrorCode 가이드]]
 
 ### ⏰ Scheduler System
 * [[Scheduler Flow|https://github.com/CSID-DGU/admin_be/wiki/%F0%9F%90%A7-%EC%9A%B0%EB%B6%84%ED%88%AC-%EA%B3%84%EC%A0%95-%EC%82%AD%EC%A0%9C-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%9F%AC]] 
