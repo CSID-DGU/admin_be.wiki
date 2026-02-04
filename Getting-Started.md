@@ -1,4 +1,4 @@
-# 📝 신입 개발자를 위한 초기 세팅 가이드
+# 📝 신입 개발자를 위한 초기 세팅 가이드 (10분 소요)
 > 서버 관리자 백엔드 파트에 합류하신 것을 환영해요! 🤗 아래 순서에 따라 로컬 개발 환경 설정을 완료해 주세요.
 
 ### 1. 기술 스택 확인
@@ -6,22 +6,23 @@
 - Java Version: Java 17 (로컬에 자바가 설치되어있어야 합니다!)
 - Framework: Spring Boot (설정 필요 없음)
 
-### 2. 설정 파일(application.yml) 준비
+### 2. 설정 파일(`application.yml`) 준비
 - 보안상 설정 파일은 레포지토리에 포함되어 있지 않습니다.
-- 관리자용 Notion > BE 페이지 > application.yml 페이지에 접속합니다.
-- 내용을 전체 복사합니다.
-- application.yml을 업데이트할 시에는 이 페이지에 꼭 수정해주고, PR로도 수정했음을 명시해주세요⚠️
-- 프로젝트 경로 src/main/resources/ 아래에 application.yml 파일을 생성하고 내용을 붙여넣습니다.
+- 관리자용 [Notion > BE 페이지 > application.yml 페이지](https://www.notion.so/application-yml-229c7692a26380fa995dcccc41375542?source=copy_link)에 접속합니다.
+- `application.yml`의 내용을 전체 복사합니다.
+- `application.yml`을 업데이트할 시에는 이 페이지에 꼭 수정해주고, PR로도 수정했음을 명시해주세요⚠️
+- 프로젝트 경로 `src/main/resources/` 아래에 `application.yml` 파일을 새로 생성하고 내용을 붙여넣습니다.
+- `application.yml`을 커밋하는 실수가 없도록 `.gitignore` 설정이 되어있어요.😀
 
 ### 3. 로컬 DB 및 프로파일 설정
-- DB 생성: 로컬 MySQL에서 web-admin 이름의 데이터베이스를 생성합니다.
+- DB 생성: 로컬 MySQL에서 `web-admin` 이름의 데이터베이스를 생성합니다.
 - 사용자 및 비밀번호 설정은 자율적으로 진행해주세요.
 
 ```SQL
 CREATE DATABASE `web-admin`;
 ```
-- 연동 설정: application.yml의 local 프로파일 섹션에서 본인의 로컬 DB username과 password가 맞는지 확인합니다.
-- 프로파일 활성화: spring.profiles.active 설정이 local로 되어 있는지 확인합니다. (application.yml의 맨 위에 있어요!)
+- 연동 설정: `application.yml`의 local 프로파일 섹션에서 본인의 로컬 DB username과 password가 맞는지 확인합니다.
+- 프로파일 활성화: `spring.profiles.active` 설정이 local로 되어 있는지 확인합니다. (`application.yml`의 맨 위에 있어요!)
 <img width="398" height="152" alt="스크린샷 2026-02-04 오후 6 18 46" src="https://github.com/user-attachments/assets/e171da1f-fbbf-456d-985c-c22fc49c1a97" />
 
 - 예시 설정 코드입니다.
@@ -63,10 +64,10 @@ Transparent native-to-ascii conversion: ✅ 체크
 - Apply 후 확인
 
 ### 6. 애플리케이션 실행
-- src/main/java/.../AdminBeApplication.java (메인 클래스)를 찾습니다.
+- `src/main/java/.../AdminBeApplication.java` (메인 클래스)를 찾습니다.
 - Run 버튼을 눌러 실행합니다.
 - 콘솔에 에러 없이 로그가 올라오고 실행되는지 확인합니다.
-- Mac OS에서 netty 에러(MacOSDnsServerAddressStreamProvider)는 무시해도 됩니다. (시스템 기본값으로 대체되어 로컬 실행 시 문제가 없으므로 무시하고 진행하셔도 됩니다.)
+- Mac OS에서 netty 에러(`MacOSDnsServerAddressStreamProvider`)는 무시해도 됩니다. (시스템 기본값으로 대체되어 로컬 실행 시 문제가 없으므로 무시하고 진행하셔도 됩니다.)
 
 ### 7. 문제가 발생했나요?
 - 이미 한글이 깨져서 보인다면: 5번 설정을 다시 확인하고, 이미 깨진 파일은 정상 텍스트를 다시 붙여넣으세요. (깃허브에 다행히 있으니까요~)
