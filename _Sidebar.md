@@ -1,7 +1,7 @@
 # 🗺️ 목차
 
 ### 🚀 Onboarding
-* [[Home]] (메인)
+* [[Getting Started|Getting Started]]
 * [[System Architecture|시스템-아키텍처]]
 * [[Convention|코드-컨벤션]]
 * [[Security|보안]]
