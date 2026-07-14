@@ -1,7 +1,6 @@
 # 🗺️ 목차
 
 ### Onboarding
-* [[Getting Started|Getting Started]]
 * [[개요|개요]]
 * [[시스템 아키텍처|시스템-아키텍처]]
 * [[코드 컨벤션|코드 컨벤션]]
