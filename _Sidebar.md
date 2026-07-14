@@ -2,7 +2,8 @@
 
 ### 🚀 Onboarding
 * [[💚Getting Started💚|Getting Started]]
-* [[시스템-아키텍처|시스템-아키텍처]]
+* [[개요|개요]]
+* [[시스템 아키텍처|시스템-아키텍처]]
 * [[코드-컨벤션|코드-컨벤션]]
 * [[인증 제외 경로(White List) 설정 가이드|인증 제외 경로(White List) 설정 가이드]]
 * [[공통 에러 응답 및 ErrorCode 가이드|공통 에러 응답 및 ErrorCode 가이드]]
