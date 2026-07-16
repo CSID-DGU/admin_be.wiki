@@ -13,7 +13,7 @@
 | 🐞 [[트러블 슈팅|Troubleshooting-Log]] | 주요 버그 해결 사례 및 기술적 의사결정 | |
 
 ## 🛠️ Tech Stack
-![Java](https://img.shields.io/badge/Java-17-blue) ![Spring Boot](https://img.shields.io/badge/SpringBoot-3.2-green) ![JPA](https://img.shields.io/badge/JPA-Hibernate-red) ![Redis](https://img.shields.io/badge/Redis-Cache-red)
+![Java](https://img.shields.io/badge/Java-17-blue) ![Spring Boot](https://img.shields.io/badge/SpringBoot-3.5.3-green) ![JPA](https://img.shields.io/badge/JPA-Hibernate-red) ![Redis](https://img.shields.io/badge/Redis-Cache-red)
 
 ## 📢 공지사항
 * **2026-01-01:** 스케줄러 트랜잭션/알림 분리 리팩토링 완료 (작성자: @saokiritoni)
