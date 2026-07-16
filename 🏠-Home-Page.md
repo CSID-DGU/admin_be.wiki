@@ -8,9 +8,9 @@
 
 | 섹션 | 설명 | 비고 |
 | :--- | :--- | :--- |
-| 🚀 [[시스템 아키텍처|System-Architecture]] | 전체 서버 구조 및 사용 기술 스택 | 필독 |
-| ⏰ [[스케줄러 & 정합성|Scheduler-Flow]] | 만료 계정 삭제 및 알림 발송 로직 | **New** |
-| 🐞 [[트러블 슈팅|Troubleshooting-Log]] | 주요 버그 해결 사례 및 기술적 의사결정 | |
+| 🚀 [[시스템 아키텍처|시스템-아키텍처]] | 전체 서버 구조 및 사용 기술 스택 | 필독 |
+| ⏰ [[스케줄러 & 정합성|🐧-우분투-계정-삭제-스케줄러]] | 만료 계정 삭제 및 알림 발송 로직 | |
+| 🐞 [[트러블슈팅|트러블슈팅]] | 주요 장애 유형별 원인·해결법 | |
 
 ## 🛠️ Tech Stack
 ![Java](https://img.shields.io/badge/Java-17-blue) ![Spring Boot](https://img.shields.io/badge/SpringBoot-3.5.3-green) ![JPA](https://img.shields.io/badge/JPA-Hibernate-red) ![Redis](https://img.shields.io/badge/Redis-Cache-red)
